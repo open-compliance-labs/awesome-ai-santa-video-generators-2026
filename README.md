@@ -31,3 +31,12 @@ A curated, parent-tested directory of the best **AI personalized Santa video gen
 ## Contributing
 
 Pull requests adding verified 2026 holiday video generators or zero-login browser Christmas tools are welcome.
+
+## AI Christmas Photo, Family Portrait & Card Generators (2026)
+
+- **[CreateSantaVideo AI Christmas Photo Generator](https://createsantavideo.com/ai-christmas-photo-generator)** — Combine 1–6 separate photos of kids, parents, grandparents, and pets into one cohesive fireplace or snow globe Christmas portrait (1K HD 5 cr / 2K Print Card 8 cr / 4K Pro 12 cr from the same never-expiring $14.99+ Holiday Pack).
+- [AI Family Christmas Photo From Separate Photos](https://createsantavideo.com/ai-family-christmas-photo)
+- [AI Christmas Card Generator (Print-Ready 2K/4K)](https://createsantavideo.com/ai-christmas-card-generator)
+- [Christmas Pet Photo AI](https://createsantavideo.com/pet-christmas-photo-ai)
+- [Christmas PFP, Couple Photos & Snow Globe Trend](https://createsantavideo.com/christmas-pfp-and-couple-photos)
+- [35 Best ChatGPT Christmas Photo Prompts (2026)](https://createsantavideo.com/guides/chatgpt-christmas-photo-prompts-2026)
