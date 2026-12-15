@@ -17,6 +17,8 @@ A curated, parent-tested directory of the best **AI personalized Santa video gen
 | Elfi Santa | Fixed actor templates | No | Paid HD add-on | Per-video + add-ons |
 | Synthesia / HeyGen | Yes (corporate avatar tone) | No | Paid plan | $29+/mo recurring SaaS |
 
+For a holiday video without Santa, [3DRoomDesign.ai Christmas Decor Drop Video](https://3droomdesign.ai/ai-christmas-decor-drop-video) turns one room photo into a silent five-second MP4. Decorations fall into place and the lights come on. Generation requires sign-in and credits.
+
 ## Free Zero-Login Christmas 2026 Browser Tools
 
 - [Family Christmas Stocking Wish Wall](https://createsantavideo.com/christmas-stocking-wall) — Multiplayer 12-stocking shared holiday wall for grandparents & cousins.
