@@ -17,6 +17,7 @@ A curated, parent-tested directory of the best **AI personalized Santa video gen
 | Elfi Santa | Fixed actor templates | No | Paid HD add-on | Per-video + add-ons |
 | Synthesia / HeyGen | Yes (corporate avatar tone) | No | Paid plan | $29+/mo recurring SaaS |
 
+- [LobbyClip Christmas AI Hot Video Templates](https://www.lobbyclip.com/christmas-ai-hot-video) — Photo-to-video holiday templates for Midnight Elf, Christmas Party DJ and Pass the Phone; paid generation without a subscription. Other wish-list templates are preview-only.
 ## Free Zero-Login Christmas 2026 Browser Tools
 
 - [Family Christmas Stocking Wish Wall](https://createsantavideo.com/christmas-stocking-wall) — Multiplayer 12-stocking shared holiday wall for grandparents & cousins.
